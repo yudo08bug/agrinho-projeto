@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte - Futuro Sustentável</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(to bottom, #7ed957, #2e7d32);
+  color:white;
+}
+
+/* HEADER */
+header{
+  padding:20px;
+  text-align:center;
+  background:rgba(0,0,0,0.3);
+}
+
+header h1{
+  font-size:32px;
+}
+
+header p{
+  margin-top:5px;
+  font-size:16px;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:40px 20px;
+}
+
+.hero h2{
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+.hero span{
+  color:yellow;
+}
+
+/* CARDS */
+.container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+  padding:20px;
+}
+
+.card{
+  background:white;
+  color:#333;
+  width:250px;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  transition:0.3s;
+  cursor:pointer;
+}
+
+.card:hover{
+  transform:scale(1.05);
+}
+
+.card h3{
+  margin:10px 0;
+}
+
+.icon{
+  font-size:40px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:15px;
+  background:rgba(0,0,0,0.3);
+  margin-top:20px;
+}
+
+/* BUTTON */
+button{
+  margin-top:20px;
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  background:yellow;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+button:hover{
+  background:orange;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>🌾 Agro Forte</h1>
+  <p>Futuro Sustentável • Equilíbrio entre produção e meio ambiente</p>
+</header>
+
+<section class="hero">
+  <h2>🌱 Produzir com responsabilidade é garantir o futuro</h2>
+  <p>O campo alimenta o mundo, e a natureza mantém a vida em equilíbrio.</p>
+  <button onclick="mostrarMensagem()">Clique para refletir 🌍</button>
+  <p id="msg"></p>
+</section>
+
+<section class="container">
+
+  <div class="card">
+    <div class="icon">🌾</div>
+    <h3>Produção Sustentável</h3>
+    <p>Produzir alimentos respeitando o solo e a natureza.</p>
+  </div>
+
+  <div class="card">
+    <div class="icon">🐄</div>
+    <h3>Animais no Campo</h3>
+    <p>Bem-estar animal e equilíbrio no ecossistema rural.</p>
+  </div>
+
+  <div class="card">
+    <div class="icon">🌳</div>
+    <h3>Meio Ambiente</h3>
+    <p>Preservar florestas, água e biodiversidade.</p>
+  </div>
+
+  <div class="card">
+    <div class="icon">⚖️</div>
+    <h3>Equilíbrio</h3>
+    <p>Produção e natureza trabalhando juntas.</p>
+  </div>
+
+</section>
+
+<footer>
+  Projeto Agrinho • Agro Forte Futuro Sustentável 🌱
+</footer>
+
+<script>
+function mostrarMensagem(){
+  document.getElementById("msg").innerText =
+  "🌍 Pequenas ações no campo geram um grande futuro sustentável!";
+}
+</script>
+
+</body>
+</html>
